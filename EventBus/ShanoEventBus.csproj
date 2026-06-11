@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+
+		<PackageId>Shano.EventBus</PackageId>
+		<Version>1.0.0</Version>
+		<Authors>Levan Shanava</Authors>
+		<Company>ShanoDev</Company>
+		<Description>Utility library for common operations and EventBus.</Description>
+
+		<PackageTags>utilities;helpers;eventbus</PackageTags>
+		<RepositoryUrl>https://github.com/yourrepo</RepositoryUrl>
+
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="DotNetCore.CAP.Dashboard" Version="10.0.1" />
+		<PackageReference Include="DotNetCore.CAP.Kafka" Version="10.0.1" />
+		<PackageReference Include="DotNetCore.CAP.PostgreSql" Version="10.0.1" />
+	</ItemGroup>
+
+</Project>
